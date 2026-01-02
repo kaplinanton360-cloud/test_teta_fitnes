@@ -1,0 +1,22 @@
+{
+    "@@locale": "ru",
+    "appTitle": "ТетаФитнес",
+    "navHome": "Главная",
+    "navWorkout": "Тренировки",
+    "navNutrition": "Питание",
+    "navCalories": "Калории",
+    "navProfile": "Профиль",
+    "workoutTitle": "План тренировок",
+    "nutritionTitle": "План питания",
+    "caloriesTitle": "Счетчик калорий",
+    "caloriesLeft": "Осталось",
+    "caloriesConsumed": "Съедено",
+    "caloriesBurned": "Сожжено",
+    "todayWorkout": "Тренировка сегодня",
+    "startWorkout": "Начать",
+    "mealBreakfast": "Завтрак",
+    "mealLunch": "Обед",
+    "mealDinner": "Ужин",
+    "mealSnack": "Перекус",
+    "addFood": "Добавить еду"
+}
